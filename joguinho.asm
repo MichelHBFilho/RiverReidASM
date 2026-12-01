@@ -46,7 +46,7 @@ jmp inicio
 	    static QuantidadeTiros + #0, #3
 	posTiros: var #3
 	CorpoTiroCaracter: var #1
-		static CorpoTiroCaracter + #0, #'i'            ; i vermelho claro
+		static CorpoTiroCaracter + #0, #'i'
 ; ======================
 ; Variaveis Helicopteros
 ; ======================
@@ -2358,9 +2358,6 @@ DesenhaCenario:
 	pop r0
     rts
 
-; r0 = posicao
-; r1 = numero
-; r2 = cor
 ; ============== ImprimeNumero ============
 ;	Imprime um número na tela.
 ;
