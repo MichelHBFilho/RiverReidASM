@@ -1,5 +1,7 @@
 # River Raid Demake
 
+**Vídeo Explicativo:** https://youtu.be/aSOcqNccCZg
+
 <p align="center">
   <img src="imagens/bemvindo.png" width="30%" alt="Imagem 1">
   <img src="imagens/jogo.png" width="30%" alt="Imagem 2">
